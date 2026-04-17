@@ -1,0 +1,110 @@
+{
+  "extName": {
+    "message": "Color Vision Filter"
+  },
+  "extDescription": {
+    "message": "Симуляция и коррекция дальтонизма на веб-страницах"
+  },
+  "cmdToggleFilter": {
+    "message": "Включить/выключить фильтр"
+  },
+  "cmdCycleMode": {
+    "message": "Переключить режим CVD"
+  },
+  "cmdToggleSimCorrection": {
+    "message": "Переключить симуляцию/коррекцию"
+  },
+  "filterEnabled": {
+    "message": "Фильтр включён"
+  },
+  "filterDisabled": {
+    "message": "Фильтр выключен"
+  },
+  "simulation": {
+    "message": "Симуляция"
+  },
+  "correction": {
+    "message": "Коррекция"
+  },
+  "normal": {
+    "message": "Нормальное зрение"
+  },
+  "protanopia": {
+    "message": "Протанопия"
+  },
+  "protanomaly": {
+    "message": "Протаномалия"
+  },
+  "deuteranopia": {
+    "message": "Дейтеранопия"
+  },
+  "deuteranomaly": {
+    "message": "Дейтераномалия"
+  },
+  "tritanopia": {
+    "message": "Тританопия"
+  },
+  "tritanomaly": {
+    "message": "Тританомалия"
+  },
+  "achromatopsia": {
+    "message": "Ахроматопсия"
+  },
+  "achromatomaly": {
+    "message": "Ахроматомалия"
+  },
+  "mild": {
+    "message": "Лёгкая"
+  },
+  "moderate": {
+    "message": "Средняя"
+  },
+  "severe": {
+    "message": "Тяжёлая"
+  },
+  "contrast": {
+    "message": "Контраст"
+  },
+  "settings": {
+    "message": "Настройки"
+  },
+  "filters": {
+    "message": "Фильтры"
+  },
+  "domains": {
+    "message": "Домены"
+  },
+  "appearance": {
+    "message": "Оформление"
+  },
+  "shortcuts": {
+    "message": "Горячие клавиши"
+  },
+  "blacklistedDomains": {
+    "message": "Чёрный список доменов"
+  },
+  "addDomain": {
+    "message": "Добавить домен..."
+  },
+  "theme": {
+    "message": "Тема"
+  },
+  "themeSystem": {
+    "message": "Системная"
+  },
+  "themeLight": {
+    "message": "Светлая"
+  },
+  "themeDark": {
+    "message": "Тёмная"
+  },
+  "shortcutsDescription": {
+    "message": "Горячие клавиши можно настроить в настройках расширений Chrome."
+  },
+  "openShortcutSettings": {
+    "message": "Открыть настройки горячих клавиш"
+  },
+  "noDomains": {
+    "message": "Нет заблокированных доменов"
+  }
+}

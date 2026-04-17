@@ -1,0 +1,39 @@
+{
+  "name": "color-vision-filter",
+  "version": "0.1.0",
+  "description": "Browser extension for color vision deficiency simulation and correction",
+  "type": "module",
+  "scripts": {
+    "dev": "wxt",
+    "dev:firefox": "wxt --browser firefox",
+    "build": "wxt build",
+    "build:firefox": "wxt build --browser firefox",
+    "zip": "wxt zip",
+    "zip:firefox": "wxt zip --browser firefox",
+    "postinstall": "wxt prepare",
+    "test": "vitest run",
+    "test:e2e": "npx playwright test extension",
+    "test:smoke": "npx playwright test smoke"
+  },
+  "dependencies": {
+    "@webext-core/messaging": "^2.3.0",
+    "@wxt-dev/module-react": "^1.1.5",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.575.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tailwind-merge": "^3.5.0",
+    "wxt": "^0.20.18"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@playwright/test": "^1.58.2",
+    "tailwindcss": "^4.2.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}

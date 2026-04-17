@@ -1,0 +1,110 @@
+{
+  "extName": {
+    "message": "Color Vision Filter"
+  },
+  "extDescription": {
+    "message": "Color vision deficiency simulation and correction for web pages"
+  },
+  "cmdToggleFilter": {
+    "message": "Toggle filter on/off"
+  },
+  "cmdCycleMode": {
+    "message": "Cycle through CVD modes"
+  },
+  "cmdToggleSimCorrection": {
+    "message": "Toggle simulation/correction"
+  },
+  "filterEnabled": {
+    "message": "Filter enabled"
+  },
+  "filterDisabled": {
+    "message": "Filter disabled"
+  },
+  "simulation": {
+    "message": "Simulation"
+  },
+  "correction": {
+    "message": "Correction"
+  },
+  "normal": {
+    "message": "Normal Vision"
+  },
+  "protanopia": {
+    "message": "Protanopia"
+  },
+  "protanomaly": {
+    "message": "Protanomaly"
+  },
+  "deuteranopia": {
+    "message": "Deuteranopia"
+  },
+  "deuteranomaly": {
+    "message": "Deuteranomaly"
+  },
+  "tritanopia": {
+    "message": "Tritanopia"
+  },
+  "tritanomaly": {
+    "message": "Tritanomaly"
+  },
+  "achromatopsia": {
+    "message": "Achromatopsia"
+  },
+  "achromatomaly": {
+    "message": "Achromatomaly"
+  },
+  "mild": {
+    "message": "Mild"
+  },
+  "moderate": {
+    "message": "Moderate"
+  },
+  "severe": {
+    "message": "Severe"
+  },
+  "contrast": {
+    "message": "Contrast"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "filters": {
+    "message": "Filters"
+  },
+  "domains": {
+    "message": "Domains"
+  },
+  "appearance": {
+    "message": "Appearance"
+  },
+  "shortcuts": {
+    "message": "Shortcuts"
+  },
+  "blacklistedDomains": {
+    "message": "Blacklisted Domains"
+  },
+  "addDomain": {
+    "message": "Add domain..."
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "themeSystem": {
+    "message": "System"
+  },
+  "themeLight": {
+    "message": "Light"
+  },
+  "themeDark": {
+    "message": "Dark"
+  },
+  "shortcutsDescription": {
+    "message": "Keyboard shortcuts can be configured in Chrome extension settings."
+  },
+  "openShortcutSettings": {
+    "message": "Open shortcut settings"
+  },
+  "noDomains": {
+    "message": "No blacklisted domains"
+  }
+}

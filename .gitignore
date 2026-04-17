@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# WXT build & generated types
+.output/
+.wxt/
+
+# Playwright MCP logs
+.playwright-mcp/
